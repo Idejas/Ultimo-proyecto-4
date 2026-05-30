@@ -1,0 +1,26 @@
+=== VeriLang Module Summary ===
+Module: Set
+Imports:
+  using List
+Spaces:
+  SuperSet
+    Set < SuperSet
+Operators:
+  negation : Bool -> Bool
+    isIn : Set -> Set -> Bool
+    implication : Bool -> Bool -> Bool
+    disjunction : Bool -> Bool -> Bool
+    union : Set -> Set -> Set [attrs]
+Variables:
+  p : Bool
+    q : Bool
+    n : Int
+Rules:
+  (implication p q) -> (disjunction (negation p) q)
+Expressions:
+  (forall x in Set . (forall S in Set . x isIn S))
+===============================
+=== Semantic Check ===
+No semantic errors found.
+=== TypePal Check ===
+[TypePal] TModel OK - no errors

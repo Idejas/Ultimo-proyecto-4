@@ -1,0 +1,13 @@
+{
+  "parseStatus": "ok",
+  "parseError": "",
+  "moduleName": "Set",
+  "imports": ["List"],
+  "spaces": ["SuperSet", "Set < SuperSet"],
+  "operators": ["negation : Bool -> Bool", "isIn : Set -> Set -> Bool", "implication : Bool -> Bool -> Bool", "disjunction : Bool -> Bool -> Bool", "union : Set -> Set -> Set [associative id:∅]"],
+  "variables": ["p : Bool", "q : Bool", "n : Int"],
+  "rules": ["(implication p q) -> (disjunction (negation p) q)"],
+  "expressions": ["(forall x in Set . (forall S in Set . x isIn S))"],
+  "semanticErrors": [],
+  "typePalErrors": []
+}

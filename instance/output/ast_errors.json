@@ -1,0 +1,13 @@
+{
+  "parseStatus": "ok",
+  "parseError": "",
+  "moduleName": "ErrorTest",
+  "imports": [],
+  "spaces": ["ValidSpace", "BadSpace < NonExistentSpace"],
+  "operators": ["myOp : Bool -> Bool"],
+  "variables": ["x : Bool"],
+  "rules": [],
+  "expressions": ["(forall y in UndefinedSpace . y myOp x)"],
+  "semanticErrors": ["Error: space NonExistentSpace is not defined", "Error: space UndefinedSpace is not defined (used in forall)"],
+  "typePalErrors": ["error(\"Undefined space `NonExistentSpace`\",|project://Proyecto2Verilang-main/instance/spec_verilang_errors.vl|(130,16,<9,22>,<9,38>))"]
+}
