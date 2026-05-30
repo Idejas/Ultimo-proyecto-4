@@ -1,0 +1,16 @@
+# Archivos generados
+target/
+instance/output/
+
+# Archivos de VS Code
+.vscode/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Kotlin / Gradle
+kotlin-gui/.gradle/
+kotlin-gui/build/
+kotlin-gui/.idea/workspace.xml
+kotlin-gui/.idea/shelf/
